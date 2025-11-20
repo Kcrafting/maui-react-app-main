@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<!-- Android 12+ 专用：将 windowSplashScreen* 属性放到 values-v31 下，避免在低版本编译时报错 -->
+	<!--<style name="Maui.SplashTheme" parent="@style/Theme.MaterialComponents.DayNight.NoActionBar">-->
+		<!-- Android 12+ 原生 SplashScreen 属性 -->
+
+	<!--</style>-->
+</resources>

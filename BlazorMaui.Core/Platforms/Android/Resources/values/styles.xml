@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- 普通应用主题：不使用 launch_splash drawable 作为 windowBackground -->
+  <style name="Maui.MainTheme" parent="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+    <!-- 透明窗口背景，避免白底顶到状态栏 -->
+    <item name="android:windowBackground">@android:color/transparent</item>
+
+    <!-- 允许绘制系统栏背景 -->
+    <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+
+    <!-- 透明状态栏/导航栏 -->
+    <item name="android:statusBarColor">@android:color/transparent</item>
+    <item name="android:navigationBarColor">@android:color/transparent</item>
+
+    <!-- 刘海区域 -->
+    <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+
+    <!-- 不使用旧式半透明标志；沉浸用代码处理 -->
+    <item name="android:windowTranslucentStatus">false</item>
+  </style>
+</resources>
