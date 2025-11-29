@@ -9,7 +9,6 @@ namespace BlazorMaui.Core
             Content = new BlazorWebView
             {
                 HostPage = "wwwroot/index.html",
-
             };
         }
     }
